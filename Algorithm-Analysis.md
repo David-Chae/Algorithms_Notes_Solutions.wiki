@@ -1,9 +1,9 @@
-# Q7. Describe algorithm analysis.
+# Describe algorithm analysis.
 
 Algorithm analysis is an important part of computational complexity theory, which provides theoretical estimation for the required resources of an algorithm to solve a specific computational problem. Analysis of algorithms is the determination of the amount of time and space resources required to execute it.
 
 
-# Q8. Why analysis of it is important?
+# Why analysis of it is important?
 
 In terms of designing a solution to an IT problem, computers are fast but not infinitely fast. The memory may be inexpensive but not free. So, computing time is therefore a bounded resource and so is the space in memory. So we should use these resources wisely and algorithms that are efficient in terms of time and space will help you do so. So, analysis is important for programmer to know if the program is efficient.
 
@@ -23,7 +23,7 @@ Complexity: How do the resource requirements of a program or algorithm scale, i.
 
 Note: Complexity affects performance but not vice-versa.
 
-Q9. Identify and Describe the types of algorithm analysis
+# Identify and Describe the types of algorithm analysis
 There are three types of algorithm analysis.
 
 Best case: Define the input for which algorithm takes less time or minimum time. In the best case calculate the lower bound of an algorithm. Example: In the linear search when search data is present at the first location of large data then the best case occurs.
