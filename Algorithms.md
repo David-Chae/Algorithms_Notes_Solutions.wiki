@@ -38,7 +38,8 @@ In order for some instructions to be an algorithm, it must have the following ch
 5) Feasible: The algorithm must be simple, generic, and practical, such that it can be executed with the available resources. It must not contain some future technology or anything.
 6) Language Independent: The Algorithm designed must be language-independent, i.e. it must be just plain instructions that can be implemented in any language, and yet the output will be the same, as expected.
 
-Q4. State the properties of algorithm.
+# Q4. State the properties of algorithm.
+
 It should terminate after a finite time.
 It should produce at least one output.
 It should take zero or more input.
@@ -47,6 +48,7 @@ Every step in the algorithm must be effective i.e. every step should do some wor
 
 
 
-Reference:
+# Reference:
+
 https://www.geeksforgeeks.org/fundamentals-of-algorithms/?ref=shm
 https://www.geeksforgeeks.org/introduction-to-algorithms/?ref=lbp
