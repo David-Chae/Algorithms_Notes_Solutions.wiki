@@ -1,10 +1,10 @@
 
-Q1. Define algorithm.
+# Q1. Define algorithm.
  - "Algorithm refers to a sequence of finite steps to solve a particular problem."
  - "A set of rules to be followed in calculations or other problem-solving operations". 
  - "A procedure for solving a mathematical problem in a finite number of steps that frequently by recursive operations".
 
-Q2. Identify and Describe types of algorithms.
+# Q2. Identify and Describe types of algorithms.
 There are several types of algorithms available. Some important algorithms are:
 
 1. [Brute Force Algorithm:](https://www.geeksforgeeks.org/brute-force-approach-and-its-pros-and-cons/) It is the simplest approach for a problem. A brute force algorithm is the first approach that comes to finding when we see a problem.
@@ -28,9 +28,25 @@ There are several types of algorithms available. Some important algorithms are:
 10. [Randomized Algorithm](https://www.geeksforgeeks.org/randomized-algorithms/): In the randomized algorithm we use a random number so it gives immediate benefit. The random number helps in deciding the expected outcome.
 
 
+# Q3.Identify and explain the characteristics of algorithms.
 
+In order for some instructions to be an algorithm, it must have the following characteristics:
+1) Clear and Unambiguous: The algorithm should be clear and unambiguous. Each of its steps should be clear in all aspects and must lead to only one meaning.
+2) Well-Defined Inputs: If an algorithm says to take inputs, it should be well-defined inputs. 
+3) Well-Defined Outputs: The algorithm must clearly define what output will be yielded and it should be well-defined as well. 
+4) Finite-ness: The algorithm must be finite, i.e. it should terminate after a finite time.
+5) Feasible: The algorithm must be simple, generic, and practical, such that it can be executed with the available resources. It must not contain some future technology or anything.
+6) Language Independent: The Algorithm designed must be language-independent, i.e. it must be just plain instructions that can be implemented in any language, and yet the output will be the same, as expected.
+
+Q4. State the properties of algorithm.
+It should terminate after a finite time.
+It should produce at least one output.
+It should take zero or more input.
+It should be deterministic means giving the same output for the same input case.
+Every step in the algorithm must be effective i.e. every step should do some work.
 
 
 
 Reference:
 https://www.geeksforgeeks.org/fundamentals-of-algorithms/?ref=shm
+https://www.geeksforgeeks.org/introduction-to-algorithms/?ref=lbp
