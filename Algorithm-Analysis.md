@@ -34,6 +34,18 @@ Average case: In the average case take all random inputs and calculate the compu
 And then we divide it by the total number of inputs. Average case = all random case time / total no of case.
 
 
+# What is Asymptotic Analysis?
+1) "Asymptotic analysis is the process of calculating the running time of an algorithm in mathematical units to find the program’s limitations, or “run-time performance.” The goal is to determine the best case, worst case and average case time required to execute a given task."
+
+2) "In Asymptotic Analysis, we evaluate the performance of an algorithm in terms of input size (we don’t measure the actual running time). We calculate, how the time (or space) taken by an algorithm increases with the input size."
+
+3) "Asymptotic analysis of an algorithm refers to defining the mathematical boundation/framing of its run-time performance. Using asymptotic analysis, we can very well conclude the best case, average case, and worst case scenario of an algorithm."
+
+
+
+
 
 # Reference:
 https://www.geeksforgeeks.org/what-is-algorithm-and-why-analysis-of-it-is-important/?ref=lbp
+https://deepai.org/machine-learning-glossary-and-terms/asymptotic-analysis
+https://www.geeksforgeeks.org/analysis-of-algorithms-set-1-asymptotic-analysis/?ref=lbp
