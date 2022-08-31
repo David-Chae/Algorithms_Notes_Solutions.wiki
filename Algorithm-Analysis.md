@@ -126,10 +126,12 @@ Worst Case: O(n), This will take place if:
 The element to be searched is on the last index
 The element to be searched is not present on the list
 
-2. In this example, we will take an array of length (n) and deals with the following cases :
+2. In this example, we will take an array of length (n) and 
+deals with the following cases :
 
-If (n) is even then our output will be 0
-If (n) is odd then our output will be the sum of the elements of the array.
+- If (n) is even then our output will be 0.
+
+- If (n) is odd then our output will be the sum of the elements of the array.
 
 # Reference:
 https://www.geeksforgeeks.org/what-is-algorithm-and-why-analysis-of-it-is-important/?ref=lbp
