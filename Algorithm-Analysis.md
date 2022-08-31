@@ -82,8 +82,9 @@ The Best Case analysis is bogus. Guaranteeing a lower bound on an algorithm does
 
 # Examples with their complexity analysis:
 1. Linear search algorithm:
+`
 
-`// Java implementation of the approach
+// Java implementation of the approach
 
 public class GFG {
 
@@ -112,6 +113,7 @@ public class GFG {
 						search(arr, n, x));
 	}
 }
+
 `
 
 Time Complexity Analysis: (In Big-O notation)
