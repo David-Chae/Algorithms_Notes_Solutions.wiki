@@ -440,7 +440,9 @@ The example data structures whose operations are analyzed using Amortized Analys
 
 Let us consider an example of simple hash table insertions. How do we decide on table size? There is a trade-off between space and time, if we make hash-table size big, search time becomes low, but the space required becomes high.
 
+In [computer science](https://en.wikipedia.org/wiki/Computer_science), amortized analysis is a method for [analyzing](https://en.wikipedia.org/wiki/Analysis_of_algorithms) a given algorithm's [complexity](https://en.wikipedia.org/wiki/Computational_complexity), or how much of a resource, especially time or memory, it takes to [execute](https://en.wikipedia.org/wiki/Execution_(computing)). The motivation for amortized analysis is that looking at the worst-case run time can be too pessimistic. Instead, amortized analysis averages the running times of operations in a sequence over that sequence.[[1]](https://en.wikipedia.org/wiki/Amortized_analysis#cite_note-tarjan-1): 306  As a conclusion: “Amortized analysis is a useful tool that complements other techniques such as [worst-case](https://en.wikipedia.org/wiki/Worst-case_execution_time) and [average-case](https://en.wikipedia.org/wiki/Average-case_complexity) analysis.“[[2]](https://en.wikipedia.org/wiki/Amortized_analysis#cite_note-fiebrink-2): 14 
 
+For a given operation of an algorithm, certain situations (e.g., input parametrizations or data structure contents) may imply a significant cost in resources, whereas other situations may not be as costly. The amortized analysis considers both the costly and less costly operations together over the whole sequence of operations. This may include accounting for different types of input, length of the input, and other factors that affect its performance
 
 # Reference:
 https://www.geeksforgeeks.org/what-is-algorithm-and-why-analysis-of-it-is-important/?ref=lbp
@@ -450,3 +452,4 @@ https://www.geeksforgeeks.org/analysis-of-algorithms-set-2-asymptotic-analysis/?
 https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/?ref=lbp
 https://www.geeksforgeeks.org/analysis-of-algorithms-set-4-analysis-of-loops/?ref=lbp
 https://www.geeksforgeeks.org/analysis-algorithm-set-5-amortized-analysis-introduction/
+https://en.wikipedia.org/wiki/Amortized_analysis
