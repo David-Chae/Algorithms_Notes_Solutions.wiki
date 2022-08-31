@@ -449,3 +449,4 @@ https://www.geeksforgeeks.org/analysis-of-algorithms-set-1-asymptotic-analysis/?
 https://www.geeksforgeeks.org/analysis-of-algorithms-set-2-asymptotic-analysis/?ref=lbp
 https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/?ref=lbp
 https://www.geeksforgeeks.org/analysis-of-algorithms-set-4-analysis-of-loops/?ref=lbp
+https://www.geeksforgeeks.org/analysis-algorithm-set-5-amortized-analysis-introduction/
