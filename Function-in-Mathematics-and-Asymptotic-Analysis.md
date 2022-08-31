@@ -34,6 +34,39 @@ where the coefficients (a0, a1, a2,…, an) are given, x can be any real number,
 Polynomial functions may be given geometric representation by means of [analytic geometry](https://www.britannica.com/science/analytic-geometry). The independent variable x is plotted along the x-axis (a horizontal line), and the dependent variable y is plotted along the y-axis (a vertical line). When the graph of a relation between x and y is plotted in the x-y plane, the relation is a function if a vertical [line](https://www.britannica.com/science/line-mathematics) always passes through only one point of the graphed curve; that is, there would be only one point f(x) corresponding to each x, which is the definition of a function. The [graph](https://www.britannica.com/science/graph-mathematics) of the function then consists of the points with [coordinates](https://www.britannica.com/science/coordinate-system) (x, y) where y = f(x). For example, the graph of the cubic [equation](https://www.britannica.com/science/equation) f(x) = x3 − 3x + 2 is shown in the figure.
 
 
+# Names
+First, it is useful to give a function a name.
+
+The most common name is "f", but we can have other names like "g" ... or even "marmalade" if we want.
+
+But let's use "f":
+
+f(x) = x^2
+
+We say "f of x equals x squared"
+
+what goes into the function is put inside parentheses () after the name of the function:
+
+So f(x) shows us the function is called "f", and "x" goes in
+
+And we usually see what a function does with the input:
+
+f(x) = x2 shows us that function "f" takes "x" and squares it.
+
+
+# Sometimes There is No Function Name
+Sometimes a function has no name, and we see something like:
+
+y = x2
+
+But there is still:
+
+an input (x)
+a relationship (squaring)
+and an output (y)
+
+
+
 # Reference:
 https://www.britannica.com/science/function-mathematics
 https://www.mathsisfun.com/sets/function.html
