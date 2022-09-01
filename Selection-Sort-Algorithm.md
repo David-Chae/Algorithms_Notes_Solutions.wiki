@@ -51,7 +51,7 @@ Auxiliary Space: O(100), no extra space is required, so it is a constant.
 
 
 
-Reference:
+# Reference:
 
 https://www.geeksforgeeks.org/selection-sort/?ref=lbp
 https://www.geeksforgeeks.org/program-to-sort-an-array-of-strings-using-selection-sort/
