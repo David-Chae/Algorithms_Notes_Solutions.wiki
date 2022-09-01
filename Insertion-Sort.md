@@ -44,3 +44,7 @@ We can use binary search to reduce the number of comparisons in normal insertion
 ### How to implement Insertion Sort for Linked List? 
 Below is simple insertion sort algorithm for linked list.
 
+* Create an empty sorted (or result) list
+* Traverse the given list, do following for every node.
+* Insert current node in sorted way in sorted or result list.
+* Change head of given linked list to head of sorted (or result) list. 
