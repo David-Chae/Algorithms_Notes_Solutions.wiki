@@ -58,11 +58,11 @@ class SelectionSort
 
 Python
 `# Python program for implementation of Selection
-# Sort
+
 import sys
 A = [64, 25, 12, 22, 11]
  
-# Traverse through all array elements
+
 for i in range(len(A)):
      
     # Find the minimum element in remaining
@@ -76,13 +76,13 @@ for i in range(len(A)):
     # the first element       
     A[i], A[min_idx] = A[min_idx], A[i]
  
-# Driver code to test above
+
 print ("Sorted array")
 for i in range(len(A)):
     print("%d" %A[i],end=" ")`
 
 
-Complexity Analysis of Selection Sort:
+## Complexity Analysis of Selection Sort:
 Time Complexity: The time complexity of Selection Sort is O(N2) as there are two nested loops:
 
 One loop to select an element of Array one by one = O(N)
@@ -91,9 +91,20 @@ Therefore overall complexity = O(N)*O(N) = O(N*N) = O(N2)
 
 Auxiliary Space: O(1) as the only extra memory used is for temporary variable while swapping two values in Array. The good thing about selection sort is it never makes more than O(n) swaps and can be useful when memory write is a costly operation. 
 
-[Sort an array of strings using Selection Sort](https://www.geeksforgeeks.org/c-program-to-sort-an-array-of-strings-using-selection-sort-2/)
+
 Is Selection Sort Algorithm stable?
-[Stability : ](https://www.geeksforgeeks.org/stability-in-sorting-algorithms/)The default implementation is not stable. However it can be made stable. Please see [stable selection sort](https://www.geeksforgeeks.org/stable-selection-sort/) for details.
+[Stability : ](https://www.geeksforgeeks.org/stability-in-sorting-algorithms/)
+The default implementation is not stable. However it can be made stable. 
+
 
 Is Selection Sort Algorithm in-place?
 Yes, it does not require extra space.
+
+
+
+
+
+Reference:
+https://www.geeksforgeeks.org/selection-sort/?ref=lbp
+
+
