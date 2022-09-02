@@ -39,6 +39,8 @@ Step 4 − quicksort right partition recursively
 
 
 
-Reference:
+# Reference:
+
 https://www.programiz.com/dsa/quick-sort
 https://www.geeksforgeeks.org/quick-sort/?ref=lbp
+https://www.tutorialspoint.com/data_structures_algorithms/quick_sort_algorithm.htm
