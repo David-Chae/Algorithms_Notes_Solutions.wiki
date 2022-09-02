@@ -179,5 +179,6 @@ And finally, since Binary Search divides the input in half at each iteration the
 P.s. and in general, when we have an algorithm that divides the data in half on each call, we are most likely dealing with logarithmic runtime: O(log n).
 
 
-Reference:
+# Reference:
+
 https://towardsdatascience.com/logarithms-exponents-in-complexity-analysis-b8071979e847
