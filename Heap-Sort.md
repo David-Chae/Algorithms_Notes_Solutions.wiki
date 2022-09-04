@@ -1,6 +1,9 @@
-# Heaps
+# Heap Sort
 
-Heapsort is a comparison-based [sorting algorithm](https://brilliant.org/wiki/sorting-algorithms/) that uses a [binary heap](https://brilliant.org/wiki/binary-heap/) data structure. Like [mergesort](https://brilliant.org/wiki/merge/), heapsort has a running time of O(n\log n),O(nlogn), and like [insertion sort](https://brilliant.org/wiki/insertion/), heapsort sorts in-place, so no extra space is needed during the sort.
+## Heap Sort Definition
+[HeapSort](https://www.geeksforgeeks.org/heap-sort/) is a comparison based sorting technique where we first build Max Heap and then swaps the root element with last element (size times) and maintains the heap property each time to finally make it sorted.
+
+Heapsort is a comparison-based [sorting algorithm](https://brilliant.org/wiki/sorting-algorithms/) that uses a [binary heap](https://brilliant.org/wiki/binary-heap/) data structure. Like [mergesort](https://brilliant.org/wiki/merge/), heapsort has a running time of O(n\log n),O(nlogn), and like [insertion sort](https://brilliant.org/wiki/insertion/), heapsort sorts **in-place**, so no extra space is needed during the sort.
 
 The binary heap data structure allows the heapsort algorithm to take advantage of the heap's heap properties and the heapsort algorithm makes use of the efficient running time for inserting to and deleting from the heap.
 
@@ -180,4 +183,8 @@ The answer lies in the comparison of their time complexity and space requirement
 
 ### Why Heap sort better than Selection sort?
 Heap sort is similar to selection sort, but with a better way to get the maximum element. It takes advantage of the heap data structure to get the maximum element in constant time.
+
+
+
+
 
