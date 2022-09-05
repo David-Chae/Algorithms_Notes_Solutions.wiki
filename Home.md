@@ -17,6 +17,7 @@ About Algorithms:
 * [Algorithm Analysis](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Analysis)
 
 About Sorting Algorithms:
+* [Library Implementation of Arrays.sort() in Java](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Library-Implementation-of-Arrays.sort()-in-Java-with-examples)
 * [Sorting Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Sorting-Algorithms)
 * [Bubble Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bubble-Sort-Algorithm)
 * [Counting Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Counting-Sort)
