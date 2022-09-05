@@ -4,4 +4,28 @@ Answers to the questions I solved are in the repository.
 This is a list of all the topics I cover for answering questions related to solving coding questions in 
 tech interview.
 
+This is all my notes that I revise before I pass an interview. 
+The contents are as follows so far. It will be updated.
+
+Prerequisite Knowledge:
+[What is function in algorithm analysis?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Function-in-Mathematics-and-Asymptotic-Analysis)
+[What is logarithm?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Logarithm)
+
+About Algorithms:
+[Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm)
+[Algorithm Classifications](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Classifications)
+[Algorithm Analysis](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Analysis)
+
+About Sorting Algorithms:
+[Sorting Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Sorting-Algorithms)
+[Bubble Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bubble-Sort-Algorithm)
+[Counting Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Counting-Sort)
+[Heap Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Heap-Sort)
+[Insertion Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Insertion-Sort)
+[Merge Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Merge-Sort)
+[Quick Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Quick-Sort)
+[Radix Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Radix-Sort)
+[Selection Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Selection-Sort-Algorithm)
+
+
 
