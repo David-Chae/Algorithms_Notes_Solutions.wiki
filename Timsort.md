@@ -21,6 +21,18 @@ After sorting individual pieces, we merge them one by one with the merge sort. W
 
 [Timsort - Python Implementation](https://github.com/David-Chae/Algorithms_Notes_Solutions/blob/master/Sorting_Algorithms/Timsort/timsort.py)
 
+Complexity Analysis:
+
+
+**Case       | Complexity**
+Best Case    | O(n)
+Average Case | O(n*log(n))
+Worst Case   | O(n*log(n))
+Space        | O(n)
+Stable       | YES
+
+
 
 Reference:
 * https://en.wikipedia.org/wiki/Timsort
+* https://www.geeksforgeeks.org/timsort/
