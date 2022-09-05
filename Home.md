@@ -8,8 +8,8 @@ This is all my notes that I revise before I pass an interview.
 The contents are as follows so far. It will be updated.
 
 Prerequisite Knowledge:
-[What is function in algorithm analysis?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Function-in-Mathematics-and-Asymptotic-Analysis)
-[What is logarithm?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Logarithm)
+* [What is function in algorithm analysis?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Function-in-Mathematics-and-Asymptotic-Analysis)
+* [What is logarithm?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Logarithm)
 
 About Algorithms:
 [Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm)
