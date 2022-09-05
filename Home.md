@@ -12,20 +12,20 @@ Prerequisite Knowledge:
 * [What is logarithm?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Logarithm)
 
 About Algorithms:
-[Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm)
-[Algorithm Classifications](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Classifications)
-[Algorithm Analysis](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Analysis)
+* [Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm)
+* [Algorithm Classifications](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Classifications)
+* [Algorithm Analysis](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Algorithm-Analysis)
 
 About Sorting Algorithms:
-[Sorting Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Sorting-Algorithms)
-[Bubble Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bubble-Sort-Algorithm)
-[Counting Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Counting-Sort)
-[Heap Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Heap-Sort)
-[Insertion Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Insertion-Sort)
-[Merge Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Merge-Sort)
-[Quick Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Quick-Sort)
-[Radix Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Radix-Sort)
-[Selection Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Selection-Sort-Algorithm)
+* [Sorting Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Sorting-Algorithms)
+* [Bubble Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bubble-Sort-Algorithm)
+* [Counting Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Counting-Sort)
+* [Heap Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Heap-Sort)
+* [Insertion Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Insertion-Sort)
+* [Merge Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Merge-Sort)
+* [Quick Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Quick-Sort)
+* [Radix Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Radix-Sort)
+* [Selection Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Selection-Sort-Algorithm)
 
 
 
