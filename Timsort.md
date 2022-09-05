@@ -29,7 +29,7 @@ Complexity Analysis:
 * Space        | O(n)
 * Stable       | YES
 
-
+![](https://scontent.fsyd4-1.fna.fbcdn.net/v/t39.30808-6/301517910_8939790819368126_4772204047641119735_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=730e14&_nc_ohc=R5k8_ZBfU2YAX-Ls2wC&tn=9IADvsBtHYMGspZc&_nc_ht=scontent.fsyd4-1.fna&oh=00_AT-PiDpBJKmV3Yn1RjkhaxyG1yslybF2-p8SxDUPyKYFcA&oe=631B409E)
 
 Reference:
 * https://en.wikipedia.org/wiki/Timsort
