@@ -23,4 +23,4 @@ After sorting individual pieces, we merge them one by one with the merge sort. W
 
 
 Reference:
-https://en.wikipedia.org/wiki/Timsort
+* https://en.wikipedia.org/wiki/Timsort
