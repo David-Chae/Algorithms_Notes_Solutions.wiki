@@ -24,12 +24,12 @@ After sorting individual pieces, we merge them one by one with the merge sort. W
 Complexity Analysis:
 
 
-**Case       | Complexity**
-Best Case    | O(n)
-Average Case | O(n*log(n))
-Worst Case   | O(n*log(n))
-Space        | O(n)
-Stable       | YES
+* **Case       | Complexity**
+* Best Case    | O(n)
+* Average Case | O(n*log(n))
+* Worst Case   | O(n*log(n))
+* Space        | O(n)
+* Stable       | YES
 
 
 
