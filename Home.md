@@ -26,6 +26,6 @@ About Sorting Algorithms:
 * [Quick Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Quick-Sort)
 * [Radix Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Radix-Sort)
 * [Selection Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Selection-Sort-Algorithm)
-
+* [Bucket Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bucket-Sort)
 
 
