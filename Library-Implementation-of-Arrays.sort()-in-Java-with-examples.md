@@ -16,31 +16,31 @@ Let's say you define a comparator that had to search through files for a time co
 The parameter type decides the chosen sorting algorithm. Take note of Arrays.sorts method signatures below.
 Quicksort is used on following primitive data types.
 
-public static void sort(int[] a) {
-  DualPivotQuicksort.sort(a, 0, a.length - 1, null, 0, 0);
-}  
+`public static void sort(int[] a) {`
+  `DualPivotQuicksort.sort(a, 0, a.length - 1, null, 0, 0);`
+`}  `
 
-public static void sort(char[] a) {
-  DualPivotQuicksort.sort(a, 0, a.length - 1, null, 0, 0);
-}
+`public static void sort(char[] a) {`
+  `DualPivotQuicksort.sort(a, 0, a.length - 1, null, 0, 0);`
+`}`
 
-public static void sort(float[] a) {
-  DualPivotQuicksort.sort(a, 0, a.length - 1, null, 0, 0);
-}
+`public static void sort(float[] a) {`
+  `DualPivotQuicksort.sort(a, 0, a.length - 1, null, 0, 0);`
+`}`
 
 
 Timsort is used for sorting objects because it is stable.
 
-public static void sort(T[] a, Comparator<? super T> c) {
-  if (c == null) {
-    sort(a);
-  } else {
-    if (LegacyMergeSort.userRequested)
-      legacyMergeSort(a, c);
-    else
-      TimSort.sort(a, 0, a.length, c, null, 0, 0);
-   }
-}
+`public static void sort(T[] a, Comparator<? super T> c) {`
+  `if (c == null) {`
+    `sort(a);`
+  `} else {`
+    `if (LegacyMergeSort.userRequested)`
+      `legacyMergeSort(a, c);`
+    `else`
+      `TimSort.sort(a, 0, a.length, c, null, 0, 0);`
+   `}`
+`}`
 
 We learn that Quicksort accepts primitive data types while Timsort accepts generics. The reason being Timsort is a stable sorting algorithm while Quicksort isn't. A stable sorting algorithm means if two items of equal value sit next to each other, they will maintain the same order after sorting.
 
