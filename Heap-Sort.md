@@ -86,13 +86,13 @@ Heapify 5: Swap 13 and 5.
 
 Heapify 3: First Swap 3 and 17, again swap 3 and 15.
 
-                 1
-             /     \
-        17         13
+                1
+            /      \
+         17         13
        /    \      /  \
-    9      15   5   10
-   / \    /  \
- 4   8  3   6
+     9      15   5   10
+    / \    /  \
+   4   8  3    6
 
 Heapify 1: First Swap 1 and 17, again swap 1 and 15, finally swap 1 and 6.
 
@@ -100,9 +100,9 @@ Heapify 1: First Swap 1 and 17, again swap 1 and 15, finally swap 1 and 6.
               /      \
           15         13
          /    \      /  \
-       9      6    5   10
-      / \    /  \
-    4   8  3    1
+        9      6    5   10
+       / \    /  \
+      4   8  3    1
 
 
 # Heap Sort Algorithm
