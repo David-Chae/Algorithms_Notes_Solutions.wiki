@@ -32,3 +32,7 @@ About Sorting Algorithms:
 
 About Search Algorithms:
 * [Search Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Search-Algorithms)
+* [Linear Search Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Linear-Search-Algorithm)
+* [Binary Search Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Binary-Search-Algorithm)
+* [Ternary Search Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Ternary-Search)
+
