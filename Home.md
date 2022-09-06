@@ -28,6 +28,7 @@ About Sorting Algorithms:
 * [Radix Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Radix-Sort)
 * [Selection Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Selection-Sort-Algorithm)
 * [Bucket Sort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bucket-Sort)
+* [Timsort Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Timsort)
 
 About Search Algorithms:
 * [Search Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Search-Algorithms)
