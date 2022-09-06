@@ -17,7 +17,7 @@ Binary Search Algorithm can be implemented in the following two ways
 
 1. Iteration Method
 
-binarySearch(arr, x, low, high)
+   binarySearch(arr, x, low, high)
         repeat till low = high
                mid = (low + high)/2
                    if (x == arr[mid])
@@ -32,7 +32,7 @@ binarySearch(arr, x, low, high)
 
 2. Recursive Method (The recursive method follows the divide and conquers approach)
 
-binarySearch(arr, x, low, high)
+   binarySearch(arr, x, low, high)
            if low > high
                return False 
    
