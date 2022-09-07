@@ -71,17 +71,17 @@ Similarly, in the fifth iteration, select 1. Now sum = 18 and solution-set = {5,
 
 
 # Different Types of Greedy Algorithm
-[Selection Sort](https://www.programiz.com/dsa/selection-sort)
-[Knapsack Problem](https://en.wikipedia.org/wiki/Knapsack_problem)
-[Minimum Spanning Tree](https://www.programiz.com/dsa/spanning-tree-and-minimum-spanning-tree)
-[Single-Source Shortest Path Problem](https://en.wikipedia.org/wiki/Shortest_path_problem)
-Job Scheduling Problem
-[Prim's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/prim-algorithm)
-[Kruskal's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/kruskal-algorithm)
-[Dijkstra's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/dijkstra-algorithm)
-[Huffman Coding](https://www.programiz.com/dsa/huffman-coding)
-[Ford-Fulkerson Algorithm](https://www.programiz.com/dsa/ford-fulkerson-algorithm)
+* [Selection Sort](https://www.programiz.com/dsa/selection-sort)
+* [Knapsack Problem](https://en.wikipedia.org/wiki/Knapsack_problem)
+* [Minimum Spanning Tree](https://www.programiz.com/dsa/spanning-tree-and-minimum-spanning-tree)
+* [Single-Source Shortest Path Problem](https://en.wikipedia.org/wiki/Shortest_path_problem)
+* Job Scheduling Problem
+* [Prim's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/prim-algorithm)
+* [Kruskal's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/kruskal-algorithm)
+* [Dijkstra's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/dijkstra-algorithm)
+* [Huffman Coding](https://www.programiz.com/dsa/huffman-coding)
+* [Ford-Fulkerson Algorithm](https://www.programiz.com/dsa/ford-fulkerson-algorithm)
 
 
-Reference:
+# Reference:
 https://www.programiz.com/dsa/greedy-algorithm
