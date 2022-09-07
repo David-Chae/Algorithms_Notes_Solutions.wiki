@@ -7,6 +7,24 @@ tech interview.
 This is all my notes that I revise before I pass an interview. 
 The contents are as follows so far. It will be updated.
 
+Pages I am working on:
+* [Behavioural Questions](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Behavioural-Questions)
+* [How to prepare for technical questions](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/How-to-prepare-for-technical-questions)
+* [Arrays and Strings](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Arrays-and-Strings)
+* [Linked Lists](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Linked-Lists)
+* [Stacks and Queues](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Stacks-and-Queues)
+* [Trees and Graphs](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Trees-and-Graphs)
+* [Bit Manipulation](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Bit-Manipulation)
+* [Math and Logic Puzzles](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Math-and-Logic-Puzzles)
+* [Object Oriented Design](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Object-Oriented-Design)
+* [Recursion and Dynamic Programming](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Recursion-and-Dynamic-Programming)
+* [System-Design-and-Scalability](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/System-Design-and-Scalability)
+* [Testing](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Testing)
+* [Java](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Java)
+* [Databases](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Databases)
+* [Threads and Locks](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Threads-and-Locks)
+
+
 Prerequisite Knowledge:
 * [What is function in algorithm analysis?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Function-in-Mathematics-and-Asymptotic-Analysis)
 * [What is logarithm?](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Logarithm)
