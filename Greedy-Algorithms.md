@@ -27,7 +27,7 @@ For example, suppose we want to find the longest path in the graph below from ro
 
 ![](https://cdn.programiz.com/cdn/farfuture/6mg9RE5q583xEvKZ9R0jpGcvYN7uSLQNwyuRlxe2-Do/mtime:1623409564/sites/tutorial2program/files/greedy_approach_na.png)
 
-Greedy Approach
+# Greedy Approach
 
 1. Let's start with the root node 20. The weight of the right child is 3 and the weight of the left child is 2.
 
@@ -41,7 +41,7 @@ However, it is not the optimal solution. There is another path that carries more
 
 Therefore, greedy algorithms do not always give an optimal/feasible solution.
 
-Greedy Algorithm
+# Greedy Algorithm
 1. To begin with, the solution set (containing answers) is empty.
 2. At each step, an item is added to the solution set until a solution is reached.
 3. If the solution set is feasible, the current item is kept.
@@ -70,4 +70,18 @@ In the fourth iteration, solution-set = {5, 5, 5, 2} and sum = 17. (We cannot se
 Similarly, in the fifth iteration, select 1. Now sum = 18 and solution-set = {5, 5, 5, 2, 1}.
 
 
+# Different Types of Greedy Algorithm
+[Selection Sort](https://www.programiz.com/dsa/selection-sort)
+[Knapsack Problem](https://en.wikipedia.org/wiki/Knapsack_problem)
+[Minimum Spanning Tree](https://www.programiz.com/dsa/spanning-tree-and-minimum-spanning-tree)
+[Single-Source Shortest Path Problem](https://en.wikipedia.org/wiki/Shortest_path_problem)
+Job Scheduling Problem
+[Prim's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/prim-algorithm)
+[Kruskal's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/kruskal-algorithm)
+[Dijkstra's Minimal Spanning Tree Algorithm](https://www.programiz.com/dsa/dijkstra-algorithm)
+[Huffman Coding](https://www.programiz.com/dsa/huffman-coding)
+[Ford-Fulkerson Algorithm](https://www.programiz.com/dsa/ford-fulkerson-algorithm)
 
+
+Reference:
+https://www.programiz.com/dsa/greedy-algorithm
