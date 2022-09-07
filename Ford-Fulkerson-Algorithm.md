@@ -81,5 +81,5 @@ Note that if the capacity for any edge is full, then that path cannot be used.
 [Ford-Fulkerson Algorithm - Python Implementation](https://github.com/David-Chae/Algorithms_Notes_Solutions/blob/master/Greedy_Algorithms/ford_fulkerson.py)
 
 
-Reference:
-https://www.programiz.com/dsa/ford-fulkerson-algorithm
+# Reference:
+* https://www.programiz.com/dsa/ford-fulkerson-algorithm
