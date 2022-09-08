@@ -48,6 +48,16 @@ The most common way to find this out is an algorithm called [Union FInd](https:/
 
 [Kruskal Algorithm - Python Implementation](https://github.com/David-Chae/Algorithms_Notes_Solutions/blob/master/Greedy_Algorithms/kruskal.py)
 
+# Kruskal's vs Prim's Algorithm
+[Prim's algorithm](https://www.programiz.com/dsa/prim-algorithm) is another popular minimum spanning tree algorithm that uses a different logic to find the MST of a graph. Instead of starting from an edge, Prim's algorithm starts from a vertex and keeps adding lowest-weight edges which aren't in the tree, until all vertices have been covered.
+
+# Kruskal's Algorithm Complexity
+The time complexity Of Kruskal's Algorithm is: O(E log E).
+
+# Kruskal's Algorithm Applications
+In order to layout electrical wiring
+In computer network (LAN connection)
+
 
 # Reference:
 * https://www.programiz.com/dsa/kruskal-algorithm
