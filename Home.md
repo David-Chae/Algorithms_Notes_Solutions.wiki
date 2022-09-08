@@ -54,3 +54,12 @@ About Search Algorithms:
 * [Binary Search Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Binary-Search-Algorithm)
 * [Ternary Search Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Ternary-Search)
 
+About Greedy Algorithm:
+* [Greedy Algorithms](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Greedy-Algorithms)
+* [Ford-Fulkerson Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Ford-Fulkerson-Algorithm)
+* [Dijkstra's Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Dijkstra's-Algorithm)
+* [Kruskal's Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Kruskal's-Algorithm)
+* [Prim's Algorithm](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Prim's-Algorithm)
+* [Huffman Coding](https://github.com/David-Chae/Algorithms_Notes_Solutions/wiki/Huffman-Coding)
+
+
