@@ -1,0 +1,54 @@
+# Kruskal's Algorithm
+In this tutorial, you will learn how Kruskal's Algorithmworks. Also, you will find working examples of Kruskal's Algorithm in C, C++, Java and Python.
+
+Kruskal's algorithm is a [minimum spanning tree](https://www.programiz.com/dsa/spanning-tree-and-minimum-spanning-tree#minimum-spanning) algorithm that takes a graph as input and finds the subset of the edges of that graph which
+
+form a tree that includes every vertex
+has the minimum sum of weights among all the trees that can be formed from the graph.
+
+# How Kruskal's algorithm works
+It falls under a class of algorithms called [greedy algorithms](http://www.personal.kent.edu/~rmuhamma/Algorithms/MyAlgorithms/Greedy/greedyIntro.htm) that find the local optimum in the hopes of finding a global optimum.
+
+We start from the edges with the lowest weight and keep adding edges until we reach our goal.
+
+The steps for implementing Kruskal's algorithm are as follows:
+
+* 1. Sort all the edges from low weight to high
+* 2. Take the edge with the lowest weight and add it to the spanning tree. If adding the edge created a cycle, then reject this edge.
+* 3. Keep adding edges until we reach all vertices.
+
+# Example of Kruskal's algorithm
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/ka-1.png)
+Start with a weighted graph
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/ka-2.png)
+Choose the edge with the least weight, if there are more than 1, choose anyone
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/ka-3.png)
+Choose the next shortest edge and add it
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/ka-4.png)
+Choose the next shortest edge that doesn't create a cycle and add it
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/ka-5.png)
+Choose the next shortest edge that doesn't create a cycle and add it
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/ka-6.png)
+Repeat until you have a spanning tree
+
+# Kruskal Algorithm Pseudocode
+Any minimum spanning tree algorithm revolves around checking if adding an edge creates a loop or not.
+
+The most common way to find this out is an algorithm called [Union FInd](https://www.cs.duke.edu/courses/cps100e/fall09/notes/UnionFind.pdf). The Union-Find algorithm divides the vertices into clusters and allows us to check if two vertices belong to the same cluster or not and hence decide whether adding an edge creates a cycle.
+
+# Kruskal Implementations
+
+[Kruskal Algorithm - Java Implementation](https://github.com/David-Chae/Algorithms_Notes_Solutions/blob/master/Greedy_Algorithms/Kruskal.java)
+
+[Kruskal Algorithm - Python Implementation](https://github.com/David-Chae/Algorithms_Notes_Solutions/blob/master/Greedy_Algorithms/kruskal.py)
+
+
+# Reference:
+* https://www.programiz.com/dsa/kruskal-algorithm
+
