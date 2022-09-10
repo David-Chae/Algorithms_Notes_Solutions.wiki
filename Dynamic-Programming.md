@@ -1,3 +1,10 @@
+# Summary
+
+Dynamic programming is a programming technique that solves a problem efficiently by storing answers to sub-problems and reusing it so there is no need to solve the same sub-problems over and over again. The technique of storing the answer of sub-problems is memoization.
+When we were little, we memorise the times table to solve complex multiplication problems. Remembering the answers to simple multiplication from 1 x 1 to 9 x 9 enables us to solve multiplication of large numbers when it's broken down to smaller problem. 
+
+# Dynamic Programming
+
 In this tutorial, you will learn what dynamic programming is. Also, you will find the comparison between dynamic programming and greedy algorithms to solve problems.
 
 Dynamic Programming is a technique in computer programming that helps to efficiently solve a class of problems that have overlapping subproblems and [optimal substructure](https://en.wikipedia.org/wiki/Optimal_substructure) property.
@@ -37,24 +44,7 @@ Dynamic programming works by storing the result of subproblems so that when thei
 
 This technique of storing the value of subproblems is called memoization. By saving the values in the array, we save time for computations of sub-problems we have already come across.
 
-var m = map(0 → 0, 1 → 1)
-function fib(n)
-    if key n is not in map m 
-        m[n] = fib(n − 1) + fib(n − 2)
-    return m[n]
-
 Dynamic programming by memoization is a top-down approach to dynamic programming. By reversing the direction in which the algorithm works i.e. by starting from the base case and working towards the solution, we can also implement dynamic programming in a bottom-up manner.
-
-function fib(n)
-    if n = 0
-        return 0
-    else
-        var prevFib = 0, currFib = 1
-        repeat n − 1 times
-            var newFib = prevFib + currFib
-            prevFib = currFib
-            currFib  = newFib
-    return currentFib
 
 # Recursion vs Dynamic Programming
 Dynamic programming is mostly applied to recursive algorithms. This is not a coincidence, most optimization problems require recursion and dynamic programming is used for optimization.
