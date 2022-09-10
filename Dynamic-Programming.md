@@ -18,11 +18,11 @@ Let n be the number of terms.
 
 We are calculating the fibonacci sequence up to the 5th term.
 
-1. The first term is 0.
-2. The second term is 1.
-3. The third term is sum of 0 (from step 1) and 1(from step 2), which is 1.
-4. The fourth term is the sum of the third term (from step 3) and second term (from step 2) i.e. 1 + 1 = 2.
-5. The fifth term is the sum of the fourth term (from step 4) and third term (from step 3) i.e. 2 + 1 = 3.
+* 1. The first term is 0.
+* 2. The second term is 1.
+* 3. The third term is sum of 0 (from step 1) and 1(from step 2), which is 1.
+* 4. The fourth term is the sum of the third term (from step 3) and second term (from step 2) i.e. 1 + 1 = 2.
+* 5. The fifth term is the sum of the fourth term (from step 4) and third term (from step 3) i.e. 2 + 1 = 3.
 
 Hence, we have the sequence 0,1,1, 2, 3. Here, we have used the results of the previous steps as shown below. This is called a dynamic programming approach.
 
@@ -74,5 +74,5 @@ Dynamic programming, on the other hand, finds the optimal solution to subproblem
 [Longest Common Subsequence](https://www.programiz.com/dsa/longest-common-subsequence)
 [Floyd-Warshall Algorithm](https://www.programiz.com/dsa/floyd-warshall-algorithm)
 
-
-Reference:
+# Reference:
+* https://www.programiz.com/dsa/dynamic-programming
