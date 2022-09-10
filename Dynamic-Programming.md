@@ -74,3 +74,5 @@ Dynamic programming, on the other hand, finds the optimal solution to subproblem
 
 # Reference:
 * https://www.programiz.com/dsa/dynamic-programming
+* https://en.wikipedia.org/wiki/Dynamic_programming
+* https://en.wikipedia.org/wiki/Optimal_substructure
