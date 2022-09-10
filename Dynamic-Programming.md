@@ -1,7 +1,15 @@
 # Summary
 
-Dynamic programming is a programming technique that solves a problem efficiently by storing answers to sub-problems and reusing it so there is no need to solve the same sub-problems over and over again. The technique of storing the answer of sub-problems is memoization.
+Dynamic programming is a programming technique that solves a problem efficiently by storing answers to sub-problems and reusing it so there is no need to solve the same sub-problems over and over again. The technique of storing the answer of sub-problems is memoization. (In [computer science](https://en.wikipedia.org/wiki/Computer_science), a problem is said to have optimal substructure if an optimal solution can be constructed from optimal solutions of its subproblems.)
 When we were little, we memorise the times table to solve complex multiplication problems. Remembering the answers to simple multiplication from 1 x 1 to 9 x 9 enables us to solve multiplication of large numbers when it's broken down to smaller problem. 
+
+# Wikipedia Intro to Dynamic Programming
+Dynamic programming is both a [mathematical optimization](https://en.wikipedia.org/wiki/Mathematical_optimization) method and a computer programming method. The method was developed by [Richard Bellman](https://en.wikipedia.org/wiki/Richard_Bellman) in the 1950s and has found applications in numerous fields, from [aerospace engineering](https://en.wikipedia.org/wiki/Aerospace_engineering) to [economics](https://en.wikipedia.org/wiki/Economics).
+
+In both contexts it refers to simplifying a complicated problem by breaking it down into simpler sub-problems in a [recursive](https://en.wikipedia.org/wiki/Recursion) manner. While some decision problems cannot be taken apart this way, decisions that span several points in time do often break apart recursively. Likewise, in computer science, if a problem can be solved optimally by breaking it into sub-problems and then recursively finding the optimal solutions to the sub-problems, then it is said to have [optimal substructure](https://en.wikipedia.org/wiki/Optimal_substructure).
+
+If sub-problems can be nested recursively inside larger problems, so that dynamic programming methods are applicable, then there is a relation between the value of the larger problem and the values of the sub-problems.[[1]](https://en.wikipedia.org/wiki/Dynamic_programming#cite_note-:0-1) In the optimization literature this relationship is called the [Bellman equation](https://en.wikipedia.org/wiki/Bellman_equation).
+
 
 # Dynamic Programming
 
