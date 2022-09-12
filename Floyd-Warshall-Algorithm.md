@@ -82,19 +82,7 @@ A4 gives the shortest path between each pair of vertices.
 
 # Floyd-Warshall Algorithm
 
-n = no of vertices
-
-A = matrix of dimension n*n
-
-for k = 1 to n
-
-    for i = 1 to n
-
-        for j = 1 to n
-
-            Ak[i, j] = min (Ak-1[i, j], Ak-1[i, k] + Ak-1[k, j])
-
-return A
+![](https://scontent.fsyd4-1.fna.fbcdn.net/v/t39.30808-6/306520480_8970365662977308_4727502783036692712_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=730e14&_nc_ohc=FW_43RKdWZ0AX8hOFH_&_nc_ht=scontent.fsyd4-1.fna&oh=00_AT99ijkO2s7MPZtDqbjZ9F3aPhOe1GR11I6cKhB82JirLg&oe=63232059)
 
 
 # Reference:
